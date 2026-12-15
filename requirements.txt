@@ -1,0 +1,9 @@
+rag-eval-es @ git+https://github.com/juanemen09/rag-eval-es
+langgraph>=1.0
+langchain-core>=1.0
+langchain-mcp-adapters>=0.1
+mcp>=1.10
+faiss-cpu>=1.8
+pytest>=8
+# optional, only for --policy llm
+anthropic>=0.40

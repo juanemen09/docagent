@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docagent"
+version = "0.1.0"
+description = "LangGraph agent over an MCP server of retrieval tools, with a step budget, stop conditions, traces and agent evals"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["rag-eval-es @ git+https://github.com/juanemen09/rag-eval-es", "langgraph>=1.0", "langchain-core>=1.0", "langchain-mcp-adapters>=0.1",
+                "mcp>=1.10", "faiss-cpu>=1.8", "numpy>=2.0"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["docagent"]

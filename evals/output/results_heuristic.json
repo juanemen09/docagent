@@ -1,0 +1,282 @@
+{
+ "policy": "heuristic",
+ "tuning_on_dev": {
+  "min_coverage": 0.1,
+  "dev": {
+   "n": 23,
+   "decision_accuracy": 1.0,
+   "tool_path_ok": 1.0,
+   "answered_cites_gold_page": 0.85,
+   "answered_with_expected_term": 0.4,
+   "refusal_recall": 1.0,
+   "mean_steps": 2.7,
+   "stop_reasons": {
+    "answered": 20,
+    "refused": 3
+   },
+   "p50_ms": 21.1
+  }
+ },
+ "summary": {
+  "n": 23,
+  "decision_accuracy": 0.87,
+  "tool_path_ok": 1.0,
+  "answered_cites_gold_page": 0.737,
+  "answered_with_expected_term": 0.526,
+  "refusal_recall": 0.333,
+  "mean_steps": 2.52,
+  "stop_reasons": {
+   "answered": 21,
+   "ungrounded": 1,
+   "refused": 1
+  },
+  "p50_ms": 20.1
+ },
+ "cases": [
+  {
+   "id": "q02",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 38.22,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": false
+  },
+  {
+   "id": "q04",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 23.98,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": false,
+   "expected_term": false
+  },
+  {
+   "id": "q06",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 22.96,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": false
+  },
+  {
+   "id": "q08",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 19.97,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": false,
+   "expected_term": false
+  },
+  {
+   "id": "q10",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 18.17,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": false,
+   "expected_term": false
+  },
+  {
+   "id": "q12",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 29.1,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": false
+  },
+  {
+   "id": "q14",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 21.71,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q16",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 17.77,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q18",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 19.09,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": false,
+   "expected_term": false
+  },
+  {
+   "id": "q20",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 15.59,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q22",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 17.28,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q24",
+   "answerable": true,
+   "stop_reason": "ungrounded",
+   "steps": 3,
+   "ms": 20.06,
+   "decision_ok": false,
+   "tool_path_ok": true
+  },
+  {
+   "id": "q26",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 21.84,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q28",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 25.63,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q30",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 23.3,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q32",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 20.03,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q34",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 18.08,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q36",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 22.36,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": false
+  },
+  {
+   "id": "q38",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 22.93,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": true,
+   "expected_term": true
+  },
+  {
+   "id": "q40",
+   "answerable": true,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 18.85,
+   "decision_ok": true,
+   "tool_path_ok": true,
+   "cited_gold_page": false,
+   "expected_term": false
+  },
+  {
+   "id": "u02",
+   "answerable": false,
+   "stop_reason": "answered",
+   "steps": 3,
+   "ms": 24.38,
+   "decision_ok": false,
+   "tool_path_ok": true
+  },
+  {
+   "id": "u04",
+   "answerable": false,
+   "stop_reason": "refused",
+   "steps": 1,
+   "ms": 11.24,
+   "decision_ok": true,
+   "tool_path_ok": true
+  },
+  {
+   "id": "u06",
+   "answerable": false,
+   "stop_reason": "answered",
+   "steps": 2,
+   "ms": 17.5,
+   "decision_ok": false,
+   "tool_path_ok": true
+  }
+ ]
+}
